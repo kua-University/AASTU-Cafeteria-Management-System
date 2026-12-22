@@ -1,2 +1,15 @@
-# AASTU-Cafeteria-Management-System
-Group Agile Scrum Simulation Project - AASTU Cafeteria Management system
+# AASTU Cafeteria Management System
+
+## Product Goal
+To build a digital cafeteria monitoring and meal tracking system for AASTU students and staff that streamlines daily meal attendance, reduces queue times, and improves food budget management.
+
+## Scrum Team & Roles
+
+* Product Owner (PO): Anatoli Dereje (@anatolidereje696-lang)
+* Scrum Master (SM): Anawar Abdela (@anawarabdela49-sudo)
+
+### Development Team 1
+* Anatoli Dereje (@anatolidereje696-lang)
+
+### Development Team 2
+* Anawar Abdela (@anawarabdela49-sudo)
