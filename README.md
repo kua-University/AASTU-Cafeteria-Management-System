@@ -15,3 +15,25 @@ To build a digital cafeteria monitoring and meal tracking system for AASTU stude
 
 ### Development Team 2
 * Anawar Abdela (@anawarabdela49-sudo)
+  
+Product Features
+
+• Admin PIN authentication for authorized cafeteria staff.
+• Weekend student registration and meal check-in (Breakfast, Lunch, Dinner).
+• Duplicate meal prevention to block double check-ins per session.
+• Live meal and headcount summary across Saturday and Sunday.
+• Student weekend attendance search by ID number.
+• Weekend budget and cost optimization report.
+
+Sprint 1 Goal
+
+Develop the core admin authentication and weekend student meal check-in functionality while demonstrating collaborative Agile Scrum workflows using GitHub.
+
+Definition of Done
+
+• Feature implementation completed.
+• Code tested.
+• Pull Request created.
+• Changes reviewed by another team member.
+• Pull Request merged into main.
+• Related issue moved to Done.
