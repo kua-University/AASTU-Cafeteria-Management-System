@@ -5,6 +5,8 @@ To build a digital cafeteria monitoring and meal tracking system for AASTU stude
 
 ## Scrum Team & Roles
 
+> Note: Our  group consists of 2 students total due to most group is in five, with the Product Owner and Scrum Master also acting as the developers across Development Team 1 and Development Team 2.
+
 * Product Owner (PO): Anatoli Dereje (@anatolidereje696-lang)
 * Scrum Master (SM): Anawar Abdela (@anawarabdela49-sudo)
 
